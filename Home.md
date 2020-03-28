@@ -24,6 +24,6 @@ Secondary sorting
 I encountered some issues during Spark installations. It was probably because of uncompatible versions. However, after all the issues with that have been resolved, it was quite smooth. In secondary sorting, I sorted the values in memory which is only acceptable for limited number of values as we may get "run out of memory" exception. We should use the 2nd approach as mentioned in the 2nd reference to overcome this limitation.
 
 ## References
-https://spark.apache.org/docs/latest/rdd-programming-guide.html
-https://www.oreilly.com/library/view/data-algorithms/9781491906170/ch01.html
+* https://spark.apache.org/docs/latest/rdd-programming-guide.html
+* https://www.oreilly.com/library/view/data-algorithms/9781491906170/ch01.html
 
